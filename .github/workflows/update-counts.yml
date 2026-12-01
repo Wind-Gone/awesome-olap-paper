@@ -1,0 +1,62 @@
+name: Update paper counts
+
+on:
+  push:
+    branches: [main, master]
+    paths:
+      - README.md
+      - Ai4DB-Paper/README.md
+      - scripts/update_counts.py
+      - .github/workflows/update-counts.yml
+  schedule:
+    - cron: "0 3 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          submodules: false
+
+      - name: Checkout AI4DB repository
+        run: |
+          rm -rf Ai4DB-Paper
+          git clone https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/Wind-Gone/awesome-ai4db-paper.git Ai4DB-Paper
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Regenerate paper counts
+        run: python scripts/update_counts.py
+
+      - name: Commit AI4DB changes
+        working-directory: Ai4DB-Paper
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          branch=$(git symbolic-ref --short refs/remotes/origin/HEAD 2>/dev/null | sed 's#origin/##' || echo main)
+          git checkout -B "$branch" HEAD
+          git add README.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update paper counts"
+            git push origin "$branch"
+          fi
+
+      - name: Commit parent repository changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md Ai4DB-Paper
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update paper counts"
+            git push
+          fi
