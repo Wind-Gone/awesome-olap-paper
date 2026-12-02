@@ -8,10 +8,10 @@
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header&text=Awesome%20OLAP%20Paper&fontSize=40" alt="Awesome OLAP Paper banner">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=680&lines=Awesome+OLAP+Paper;630+papers+indexed" alt="Typing summary">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=680&lines=Awesome+OLAP+Paper;643+papers+indexed" alt="Typing summary">
 </div>
 
-![papers](https://img.shields.io/badge/papers-630-blue?style=for-the-badge) ![categories](https://img.shields.io/badge/categories-7-purple?style=for-the-badge) ![VLDB 27](https://img.shields.io/badge/VLDB%2027-63-orange?style=for-the-badge) ![SIGMOD 27](https://img.shields.io/badge/SIGMOD%2027-110-red?style=for-the-badge) ![ICDE](https://img.shields.io/badge/ICDE-20-blueviolet?style=for-the-badge) [![license](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)](LICENSE)
+![papers](https://img.shields.io/badge/papers-643-blue?style=for-the-badge) ![categories](https://img.shields.io/badge/categories-7-purple?style=for-the-badge) ![VLDB 27](https://img.shields.io/badge/VLDB%2027-63-orange?style=for-the-badge) ![SIGMOD 27](https://img.shields.io/badge/SIGMOD%2027-110-red?style=for-the-badge) ![ICDE](https://img.shields.io/badge/ICDE-20-blueviolet?style=for-the-badge) [![license](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)](LICENSE)
 
 [Changelog](CHANGELOG.md) · Web version: [Paper Explorer](https://wind-gone.top//papers/?repo=olap)
 
@@ -20,7 +20,7 @@
 
 | Section | Papers |
 | --- | ---: |
-| [Architecture Design](#architecture-design) | 177 |
+| [Architecture Design](#architecture-design) | 190 |
 | [Query](#query) | 163 |
 | [Storage](#storage) | 59 |
 | [Database Kernel](#database-kernel) | 51 |
@@ -198,6 +198,19 @@ Thanks to all authors of the paper/repository I cite :D
 4. [AMA-Bench: Evaluating Long-Horizon Memory for Agentic Applications](https://proceedings.mlr.press/v306/zhao26bs.html) [ICML 26]
 5. [Benchmarking Agent Memory in Interdependent Multi-Session Agentic Tasks (MemoryArena)](https://arxiv.org/pdf/2602.16313) [ICML 26]
 6. [Are We Ready For An Agent-Native Memory System?](https://arxiv.org/pdf/2606.24775) [arXiv 26]
+7. [VikingMem: A Memory Base Management System for Stateful LLM-based Applications](https://www.vldb.org/pvldb/vol19/p4344-ke.pdf) [VLDB 26]
+8. [Hierarchical Long-Term Semantic Memory for LinkedIn's Hiring Agent](https://arxiv.org/pdf/2604.26197) [KDD 26]
+9. [Dynamic Memory Forest: Constructing and Tracing Conversational Trajectories for Long-Term Conversation](https://dl.acm.org/doi/pdf/10.1145/3805712.3809646) [SIGIR 26]
+10. [TAPE: A Temporal Graph-Based Memory System for Personal LLM Agents](https://ieeexplore.ieee.org/ielx8/11629178/11629165/11629352.pdf?arnumber=11629352) [ICDE 26]
+11. [Cloudless Tomorrow: A Memory-Centric System for Self-Improving Device-Cloud LLM Agents](https://dl.acm.org/doi/pdf/10.1145/3828523.3857092) [ATC 26]
+12. [Arming Data Agents with Tribal Knowledge](https://www.vldb.org/pvldb/vol19/p5134-biswal.pdf) [VLDB 27]
+13. [SuperDRI: Graph-Guided Autonomous Troubleshooting for Cloud Databases](https://www.vldb.org/pvldb/vol19/p4678-zhu.pdf) [VLDB 26]
+14. [AgenticData: An Agentic Data System on Heterogeneous Data](https://www.vldb.org/2026/Workshops/VLDB-Workshops-2026/DATAI-ADS/ADS26_16.pdf) [VLDB 26]
+15. [MemGraphRAG: Memory-based Multi-Agent System for Graph Retrieval-Augmented Generation](https://arxiv.org/pdf/2606.00610) [KDD 26]
+16. [Networked Agent Memory and Causality Representation: Experiences towards Interpretable Cloud-Scale Root-Causing](https://cs.nju.edu.cn/_upload/tpl/01/65/357/template357/lunwen/2026/sigcomm26-renyanyu.pdf) [SIGCOMM 26]
+17. [MemLens: A Value-Aware Memory Management System with Interactive Analytics for LLM-based Agents](https://www.vldb.org/pvldb/vol19/p4606-wei.pdf) [VLDB 26]
+18. [SagaLLM: Context Management, Validation, and Transaction Guarantees for Multi-Agent LLM Planning](https://www.vldb.org/pvldb/vol18/p4874-chang.pdf) [VLDB 25]
+19. [Data Management for Agentic Memory: Foundations, Systems, and Challenges](https://www.vldb.org/pvldb/vol19/p4888-li.pdf) [VLDB 26]
 
 ### Distributed Database
 1. [Kaviar: Auditable and Privacy-Preserving Cross-Chain Transfers](https://www.vldb.org/pvldb/vol20/p191-ren.pdf) [VLDB 27]
