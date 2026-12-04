@@ -217,7 +217,7 @@ Thanks to all authors of the paper/repository I cite :D
 2. [Federated Computation of ROC and PR Curves](https://www.vldb.org/pvldb/vol20/p325-xu.pdf) [VLDB 27]
 3. [DQSim: Does the Task Assignment Slow Down Your Distributed Database System?]() [SIGMOD 27]
 4. [NOC-NOC: Towards Performance-optimal Distributed Transactions](https://dl.acm.org/doi/pdf/10.1145/3639264#page=1.52) [SIGMOD 24]
-5. [Native Distributed Databases: Problems, Challenges and Opportunities](https://www.vldb.org/pvldb/vol17/p4217-xu.pdf) [VLDB 24 Tutorial]
+5. [Native Distributed Databases: Problems, Challenges and Opportunities](https://www.vldb.org/pvldb/vol17/p4217-xu.pdf) [VLDB 24]
 6. [Consistency in Non-Transactional Distributed Storage Systems](https://arxiv.org/pdf/1512.00168) [arXiv 15]
 
 ### Transaction Database
@@ -273,10 +273,10 @@ Thanks to all authors of the paper/repository I cite :D
 2. [Phantom Neighbors: Information Leakage and Its Prevention in Access-Controlled Vector Databases]() [SIGMOD 27]
 
 #### Survey
-1. [Advances of Query Processing in Vector Databases](https://vdb-query-processing.github.io/static/pdfs/vector_tutorial_vldb2026.pdf) [VLDB 26 Tutorial]
+1. [Advances of Query Processing in Vector Databases](https://vdb-query-processing.github.io/static/pdfs/vector_tutorial_vldb2026.pdf) [VLDB 26]
 2. [A Survey on Query Processing in Vector Databases](https://xiejiadong.github.io/files/paper/vector_survey.pdf) [arXiv 26]
 3. [Filtered Approximate Nearest Neighbor Search in Vector Databases: System Design and Performance Analysis](https://arxiv.org/pdf/2602.11443) [arXiv 26]
-4. [Vector Search for the Future: From Memory-Resident, Static Heterogeneous Storage, to Cloud-Native Architectures](https://arxiv.org/pdf/2601.01937) [SIGMOD 26 tutorial]
+4. [Vector Search for the Future: From Memory-Resident, Static Heterogeneous Storage, to Cloud-Native Architectures](https://arxiv.org/pdf/2601.01937) [SIGMOD 26]
 5. [BigVectorBench: Heterogeneous Data Embedding and Compound Queries are Essential in Evaluating Vector Databases](https://www.vldb.org/pvldb/vol18/p1536-zhan.pdf) [VLDB 25]
 6. [向量数据库及DB4LLM技术](https://www.jos.org.cn/jos/news/view/20250909140220001) [JOS 25]
 7. [Evaluating and Generating Query Workloads for High Dimensional Vector Similarity Search](https://dl.acm.org/doi/pdf/10.1145/3711896.3737383) [KDD 25]
@@ -610,7 +610,7 @@ Thanks to all authors of the paper/repository I cite :D
 8.  [Rethinking LSM-tree based Key-Value Stores: A Survey](https://arxiv.org/pdf/2507.09642) [arXiv 25]
 9. [How to Grow an LSM-tree? Towards Bridging the Gap Between Theory and Practice](https://dl.acm.org/doi/pdf/10.1145/3725310) [SIGMOD 25]
 10. [CaaS-LSM: Compaction-as-a-Service for LSM-based Key-Value Stores in Storage Disaggregated Infrastructure](https://qiaolin-yu.github.io/pubs/V2mod124-yu.pdf) [SIGMOD 24]
-11. [Dissecting, Designing, and Optimizing LSM-based Data Stores](https://dl.acm.org/doi/pdf/10.1145/3514221.3522563) [SIGMOD 22 Tutorial]
+11. [Dissecting, Designing, and Optimizing LSM-based Data Stores](https://dl.acm.org/doi/pdf/10.1145/3514221.3522563) [SIGMOD 22]
 12. [Magma: A High Data Density Storage Engine Used in Couchbase](https://www.vldb.org/pvldb/vol15/p3496-lakshman.pdf#page=1.23) [VLDB 22]
 
 ### Index
@@ -686,7 +686,7 @@ Thanks to all authors of the paper/repository I cite :D
 7. [GPU Database Systems Characterization and Optimization](https://www.vldb.org/pvldb/vol17/p441-cao.pdf) [[VLDB 24](https://github.com/jiashenC/gpudb-char-and-opt)]
 8. [The Art of Latency Hiding in Modern Database Engines](https://www.vldb.org/pvldb/vol17/p577-huang.pdf) [[VLDB 24](https://github.com/sfu-dis/mosaicdb)]
 9. [A survey on transactional stream processing](https://link.springer.com/article/10.1007/s00778-023-00814-z) [VLDBJ 23]
-10. [Disaggregated Database Systems](https://www.cs.purdue.edu/homes/csjgwang/pubs/SIGMOD23_Tutorial_DisaggregatedDB.pdf) [VLDB 23 Tutorial]
+10. [Disaggregated Database Systems](https://www.cs.purdue.edu/homes/csjgwang/pubs/SIGMOD23_Tutorial_DisaggregatedDB.pdf) [VLDB 23]
 11. [Lakehouse: A New Generation of Open Platforms that Unify Data Warehousing and Advanced Analytics](https://www.cidrdb.org/cidr2021/papers/cidr2021_paper17.pdf) [CIDR 21]
 
 ### Optimization
